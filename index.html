@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>komayuki | ソフトウェアエンジニア</title>
+<meta name="description" content="フロントエンド・バックエンド対応、Webアプリケーション開発歴11年。リモートワークのお仕事を募集しています。">
+<link rel="canonical" href="https://komayuki.github.io/career/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://komayuki.github.io/career/">
+<meta property="og:title" content="komayuki | ソフトウェアエンジニア">
+<meta property="og:description" content="フロントエンド・バックエンド対応、Webアプリケーション開発歴11年。リモートワークのお仕事を募集しています。">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@komayuki13">
+<style>
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #f7f7f5;
+  color: #333;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+main { max-width: 680px; margin: 0 auto; padding: 0 20px 64px; }
+h1, h2, h3, p, ul, dl, dd, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: #333; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid #333; outline-offset: 3px; }
+
+.hero { padding: 56px 0 8px; }
+.hero h1 { font-size: 2rem; line-height: 1.3; }
+.hero .role { margin-top: 4px; font-weight: 600; }
+.sns { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 6px; font-size: 0.9375rem; }
+.sns a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+.sns a:hover span { text-decoration: underline; }
+.hero .lead { margin-top: 16px; }
+.hero .meta { margin-top: 4px; color: #666; font-size: 0.9375rem; }
+.cta {
+  display: inline-block; margin-top: 20px; padding: 10px 24px;
+  border-radius: 6px;
+  background: #7fb4e8; color: #333;
+  font-weight: 700; text-decoration: none;
+}
+.cta:hover { background: #5f9fdc; }
+
+section { padding-top: 48px; }
+h2 { font-size: 1.125rem; }
+
+.can-do li { margin-top: 16px; }
+.can-do h3 { font-size: 1rem; }
+.can-do p { color: #555; font-size: 0.9375rem; }
+
+.status { margin-top: 16px; font-size: 0.875rem; line-height: 1.7; }
+.status h3 { margin-top: 14px; font-size: 0.8125rem; color: #666; }
+.skills li, .axis { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+.status .name { flex: 0 0 6.2em; }
+.status .yrs { flex: 0 0 3.2em; text-align: right; font-variant-numeric: tabular-nums; }
+.status .track {
+  position: relative; flex: 1; height: 14px;
+  background: repeating-linear-gradient(90deg, #ddd 0 1px, transparent 1px calc(100% / 12));
+  border-right: 1px solid #ddd;
+}
+.skills .track i { position: absolute; top: 3px; height: 8px; border-radius: 2px; background: #7fb4e8; }
+.axis .track { background: none; border: 0; height: 1.4em; }
+.axis .track i { position: absolute; top: 0; font-style: normal; font-size: 0.6875rem; color: #666; white-space: nowrap; }
+.avail { margin-bottom: 24px; }
+.avail dl div { display: flex; gap: 12px; margin-top: 2px; }
+.avail dt { flex: 0 0 6.5em; color: #666; }
+.avail dd { flex: 1; }
+.open b { display: inline-block; margin-right: 10px; padding: 0 10px; border-radius: 3px; background: #dcefe1; color: #2f6f45; font-weight: 400; }
+.week { width: 100%; max-width: 360px; margin: 12px 0 14px; border-collapse: collapse; table-layout: fixed; text-align: center; }
+.week caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.week th, .week td { border: 1px solid #ccc; padding: 2px 0; }
+.week th { font-weight: 400; color: #666; }
+.week td { font-size: 1.125rem; line-height: 1.5; }
+.week td.on { color: #3f9a5d; }
+.week td.off { color: #d98880; }
+.week td.na { color: #999; }
+.status-note { margin-top: 16px; color: #666; font-size: 0.75rem; }
+.tags { color: #666; font-size: 0.875rem; }
+.tags li { display: inline; }
+.tags li + li::before { content: " / "; }
+
+.history > li { margin-top: 28px; }
+.history .period { color: #666; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+.history h3 { font-size: 1rem; line-height: 1.6; }
+.history .desc { margin-top: 6px; font-size: 0.9375rem; }
+.history .tags { margin-top: 4px; }
+
+.contact p { margin-top: 12px; }
+footer { padding: 24px 20px 40px; color: #666; font-size: 0.8125rem; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1>komayuki</h1>
+    <p class="role">ソフトウェアエンジニア</p>
+    <p class="sns"><a href="https://x.com/komayuki13" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>@komayuki13</span></a><a href="https://github.com/komayuki" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>komayuki</span></a></p>
+    <div class="status avail">
+      <p class="open"><b>募集中</b>お仕事を募集しています</p>
+      <table class="week">
+        <caption>稼働できる曜日</caption>
+        <tr><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th><th scope="col">日</th></tr>
+        <tr><td class="on" aria-label="稼働可">○</td><td class="on" aria-label="稼働可">○</td><td class="on" aria-label="稼働可">○</td><td class="off" aria-label="稼働不可">×</td><td class="off" aria-label="稼働不可">×</td><td class="off" aria-label="稼働不可">×</td><td class="na" aria-label="対象外">-</td></tr>
+      </table>
+      <dl>
+        <div><dt>稼働開始</dt><dd>2026年12月〜</dd></div>
+        <div><dt>稼働日</dt><dd>週3日（月曜〜水曜）</dd></div>
+        <div><dt>働き方</dt><dd>リモートワーク</dd></div>
+        <div><dt>契約形態</dt><dd>業務委託・請負</dd></div>
+        <div><dt>ミーティング</dt><dd>平日対応可</dd></div>
+        <div><dt>体制</dt><dd>チーム参画も、一人での開発も可。丸ごとお任せもOK</dd></div>
+        <div><dt>案件</dt><dd>種類は問いません。お気軽にご連絡ください</dd></div>
+      </dl>
+    </div>
+    <p class="lead">2015年からWebアプリケーションの開発に携わり、11年になります。React / Next.js / TypeScript でのフロントエンド開発を軸に、API開発やDB設計などバックエンドも担当してきました。直近では、顧客へのヒアリングから要件定義、設計、実装、運用までを一貫して行っています。実装には Claude、Devin、Cursor などの生成AIを日常的に使っています。</p>
+    <a class="cta" href="https://x.com/komayuki13" target="_blank" rel="me noopener">XでDMする（@komayuki13）</a>
+  </header>
+
+  <section aria-labelledby="can-do">
+    <h2 id="can-do">できること</h2>
+    <ul class="can-do">
+      <li>
+        <h3>要件が固まる前から</h3>
+        <p>顧客へのヒアリングから業務課題の整理、要件定義、仕様策定、UI/UX設計、DB設計、実装、リリース、運用・改善まで一貫して担当します。</p>
+      </li>
+      <li>
+        <h3>フロントエンドの設計・実装</h3>
+        <p>React / Next.js / TypeScript での設計、技術選定、実装。</p>
+      </li>
+      <li>
+        <h3>バックエンド・DB</h3>
+        <p>API開発、DB設計。Node.js / Ruby / Rails / Laravel / Prisma / Hasura / MySQL / PostgreSQL。</p>
+      </li>
+      <li>
+        <h3>生成AIを活用した開発</h3>
+        <p>Claude、Devin、Cursor を使って実装を進めています。Claude のスキル作成や Devin のセットアップなど、チームでAIを使うための環境づくりも経験があります。MCPサーバーを開発して、Claude とアプリケーションを接続することもできます。</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="stack">
+    <h2 id="stack">技術スタック</h2>
+    <div class="status">
+      <div class="axis" aria-hidden="true"><span class="name"></span><span class="track"><i style="left:0%">2015</i><i style="left:41.667%">2020</i><i style="left:83.333%">2025</i></span><span class="yrs"></span></div>
+      <h3>フロントエンド</h3>
+      <ul class="skills">
+        <li title="2015年10月〜現在"><span class="name">JavaScript</span><span class="track" aria-hidden="true"><i style="left:6.25%;width:93.06%"></i></span><span class="yrs">11年</span></li>
+        <li title="2018年4月〜現在"><span class="name">React</span><span class="track" aria-hidden="true"><i style="left:27.08%;width:72.22%"></i></span><span class="yrs">8年</span></li>
+        <li title="2018年6月〜現在"><span class="name">Next.js</span><span class="track" aria-hidden="true"><i style="left:28.47%;width:70.83%"></i></span><span class="yrs">8年</span></li>
+        <li title="2018年6月〜現在"><span class="name">TypeScript</span><span class="track" aria-hidden="true"><i style="left:28.47%;width:70.83%"></i></span><span class="yrs">8年</span></li>
+        <li title="2020年2月〜2022年3月"><span class="name">GraphQL</span><span class="track" aria-hidden="true"><i style="left:42.36%;width:18.06%"></i></span><span class="yrs">2年</span></li>
+        <li title="2017年3月〜2018年2月"><span class="name">Vue.js</span><span class="track" aria-hidden="true"><i style="left:18.06%;width:8.33%"></i></span><span class="yrs">1年</span></li>
+        <li title="2025年4月〜2026年12月"><span class="name">refine</span><span class="track" aria-hidden="true"><i style="left:85.42%;width:13.89%"></i></span><span class="yrs">1年</span></li>
+      </ul>
+      <h3>バックエンド</h3>
+      <ul class="skills">
+        <li title="2015年10月〜2018年2月、2018年6月〜2022年3月"><span class="name">PHP</span><span class="track" aria-hidden="true"><i style="left:6.25%;width:20.14%"></i><i style="left:28.47%;width:31.94%"></i></span><span class="yrs">6年</span></li>
+        <li title="2018年6月〜2022年3月"><span class="name">Laravel</span><span class="track" aria-hidden="true"><i style="left:28.47%;width:31.94%"></i></span><span class="yrs">3年</span></li>
+        <li title="2018年6月〜2022年3月"><span class="name">Firebase</span><span class="track" aria-hidden="true"><i style="left:28.47%;width:31.94%"></i></span><span class="yrs">3年</span></li>
+        <li title="2023年4月〜2025年4月"><span class="name">Node.js</span><span class="track" aria-hidden="true"><i style="left:68.75%;width:17.36%"></i></span><span class="yrs">2年</span></li>
+        <li title="2023年4月〜2025年4月"><span class="name">Go</span><span class="track" aria-hidden="true"><i style="left:68.75%;width:17.36%"></i></span><span class="yrs">2年</span></li>
+        <li title="2025年4月〜2026年12月"><span class="name">Hasura</span><span class="track" aria-hidden="true"><i style="left:85.42%;width:13.89%"></i></span><span class="yrs">1年</span></li>
+        <li title="2025年4月〜2026年12月"><span class="name">Drizzle</span><span class="track" aria-hidden="true"><i style="left:85.42%;width:13.89%"></i></span><span class="yrs">1年</span></li>
+        <li title="2026年4月〜現在"><span class="name">Prisma</span><span class="track" aria-hidden="true"><i style="left:93.75%;width:5.56%"></i></span><span class="yrs">8ヶ月</span></li>
+      </ul>
+      <h3>データベース</h3>
+      <ul class="skills">
+        <li title="2018年6月〜2022年3月、2023年4月〜2025年4月"><span class="name">MySQL</span><span class="track" aria-hidden="true"><i style="left:28.47%;width:31.94%"></i><i style="left:68.75%;width:17.36%"></i></span><span class="yrs">5年</span></li>
+        <li title="2018年6月〜2022年3月"><span class="name">Firestore</span><span class="track" aria-hidden="true"><i style="left:28.47%;width:31.94%"></i></span><span class="yrs">3年</span></li>
+        <li title="2025年4月〜2026年12月"><span class="name">PostgreSQL</span><span class="track" aria-hidden="true"><i style="left:85.42%;width:13.89%"></i></span><span class="yrs">1年</span></li>
+      </ul>
+      <h3>インフラ・その他</h3>
+      <ul class="skills">
+        <li title="2022年4月〜現在"><span class="name">Docker</span><span class="track" aria-hidden="true"><i style="left:60.42%;width:38.89%"></i></span><span class="yrs">4年</span></li>
+        <li title="2023年4月〜2025年4月"><span class="name">AWS</span><span class="track" aria-hidden="true"><i style="left:68.75%;width:17.36%"></i></span><span class="yrs">2年</span></li>
+        <li title="2020年4月〜2020年7月"><span class="name">WordPress</span><span class="track" aria-hidden="true"><i style="left:43.75%;width:2.78%"></i></span><span class="yrs">4ヶ月</span></li>
+      </ul>
+      <p class="status-note">職歴の期間から算出した使用時期と年数です。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="history">
+    <h2 id="history">職歴</h2>
+    <ol class="history">
+      <li>
+        <p class="period">2026年4月 – 現在</p>
+        <div>
+          <h3>Webアプリケーションエンジニア（請負）</h3>
+          <p class="desc">不動産営業組織向けDXツールの新規開発と運用を担当しています。システム要件が固まる前の段階から参画し、顧客へのヒアリングで効率化・可視化したい業務を整理したうえで、要件定義、仕様策定、UI/UX設計、DB設計、実装、リリース、運用・改善までを一貫して行っています。営業活動や案件進捗、各種KPIを一元管理・可視化するWebアプリケーションです。あわせてMCPサーバーを開発し、Claude とこのアプリケーションを接続できるようにしました。</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>MCP</li><li>Docker</li><li>VPS</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2025年4月 – 2026年12月（予定）</p>
+        <div>
+          <h3>フロントエンドエンジニア（準委任）</h3>
+          <p class="desc">自社プロダクトの開発を担当しています。Hasura と refine を使ったアプリケーションの実装に加えて、DB設計と開発環境の整備を行っています。</p>
+          <ul class="tags"><li>PostgreSQL</li><li>Hasura</li><li>Drizzle</li><li>refine</li><li>React</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2022年4月 – 現在</p>
+        <div>
+          <h3>フロントエンドエンジニア（準委任）</h3>
+          <p class="desc">Next.js を使った自社プロダクトのフロントエンドを、設計・技術選定から実装まで担当しています。開発環境の整備に加えて、Claude や Devin を使った生成AI開発環境の整備と運用も行っています。</p>
+          <ul class="tags"><li>TypeScript</li><li>React</li><li>Next.js</li><li>Docker</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2023年4月 – 2025年4月</p>
+        <div>
+          <h3>フロントエンドエンジニア（準委任）</h3>
+          <p class="desc">家族向け家計簿アプリ（既存サービス）の開発と運用を担当しました。フロントエンドに加えて、バックエンドとAPIの開発、ネイティブアプリ開発、DB設計、テスト・QAまで携わりました。</p>
+          <ul class="tags"><li>AWS</li><li>Go</li><li>Node.js</li><li>React</li><li>MySQL</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2020年2月 – 2022年3月</p>
+        <div>
+          <h3>フロントエンドエンジニア（準委任）</h3>
+          <p class="desc">React と GraphQL を使った自社プロダクトのフロントエンド開発を、3〜10人のチームで担当しました。</p>
+          <ul class="tags"><li>TypeScript</li><li>React</li><li>GraphQL</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2020年4月 – 2020年7月</p>
+        <div>
+          <h3>フロントエンドエンジニア（準委任）</h3>
+          <p class="desc">Webメディアの開発を担当しました。WordPressのテンプレート編集と機能拡張を行いました。</p>
+          <ul class="tags"><li>PHP</li><li>WordPress</li><li>JavaScript</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2018年6月 – 2022年3月</p>
+        <div>
+          <h3>Webアプリケーションエンジニア（準委任）</h3>
+          <p class="desc">自社プロダクトの開発を、バックエンドからフロントエンドまで担当しました。Firestore とDBの設計、Laravel でのAPI実装、Next.js でのフロントエンド開発を行いました。</p>
+          <ul class="tags"><li>PHP</li><li>Laravel</li><li>Firebase</li><li>MySQL</li><li>Next.js</li><li>TypeScript</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2018年4月 – 2018年5月</p>
+        <div>
+          <h3>フロントエンドエンジニア（準委任）</h3>
+          <p class="desc">Web接客ツールのJavaScript SDKを設計・開発しました。Google Analytics のように、サイトへ埋め込んで使うタグです。</p>
+          <ul class="tags"><li>JavaScript</li><li>Preact</li><li>React</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2017年3月 – 2018年2月</p>
+        <div>
+          <h3>フロントエンドエンジニア（準委任）</h3>
+          <p class="desc">予約管理画面のフロントエンドを、Knockout.js から Vue.js へリニューアルしました。フロントエンド3人のチームで開発しました。</p>
+          <ul class="tags"><li>PHP</li><li>JavaScript</li><li>Vue.js</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="period">2015年10月 – 2017年3月</p>
+        <div>
+          <h3>フロントエンドエンジニア（準委任）</h3>
+          <p class="desc">採用管理システムと求人サイトの開発を、フロントエンドからバックエンドまで担当しました。</p>
+          <ul class="tags"><li>PHP</li><li>FuelPHP</li><li>JavaScript</li><li>Knockout.js</li></ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="contact" aria-labelledby="contact">
+    <h2 id="contact">連絡先</h2>
+    <p>お仕事のご相談はXのDMへ：<a href="https://x.com/komayuki13" target="_blank" rel="me noopener">@komayuki13</a></p>
+  </section>
+</main>
+<footer>© komayuki</footer>
+</body>
+</html>
